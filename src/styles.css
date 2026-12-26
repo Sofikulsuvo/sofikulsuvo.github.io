@@ -2548,24 +2548,25 @@ main {
   }
   .term-chrome {
     gap: 8px;
+    flex-wrap: wrap;
+  }
+  .term-title {
+    min-width: 0;
+    font-size: clamp(9px, 2.8vw, 11.5px);
   }
   .term-status {
-    font-size: 9px;
+    margin-left: auto;
+    font-size: 8.5px;
   }
   .term-body {
     padding: 12px;
     font-size: 11px;
   }
   .term-quick {
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    scrollbar-width: none;
-  }
-  .term-quick::-webkit-scrollbar {
-    display: none;
+    overflow: visible;
+    flex-wrap: wrap;
   }
   .term-quick button {
-    flex: 0 0 auto;
     min-height: 40px;
   }
   .modal-backdrop,
