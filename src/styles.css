@@ -977,6 +977,11 @@ main {
   align-items: start;
 }
 
+.about-copy,
+.about-terminal {
+  min-width: 0;
+}
+
 .about-lead {
   font-size: 15.5px;
   line-height: 1.82;
