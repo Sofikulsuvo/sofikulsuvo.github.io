@@ -64,6 +64,11 @@ button, input {
   transition: background-color 0.28s ease, color 0.28s ease;
 }
 
+.site p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
 .site.light {
   --bg: #f4f7f5;
   --bg-elevated: #ffffff;
