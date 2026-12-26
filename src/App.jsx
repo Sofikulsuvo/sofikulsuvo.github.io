@@ -546,29 +546,35 @@ export default function App() {
             </p>
           </div>
 
-          <div className="about-grid">
-            <div className="about-copy">
+          <div className="row g-4 align-items-start about-grid">
+            <div className="col-12 col-xl-7 about-copy">
               <p className="about-lead">{profile.summary}</p>
 
-              <div className="pillar-row">
-                <article className="pillar-card" onMouseMove={onSpotlightMove}>
-                  <Icon name="shield" size={20} />
-                  <h3>Blue &amp; Red Team</h3>
-                  <p>SIEM detection, MITRE ATT&amp;CK labs, alert tuning, and authorized pentesting practice.</p>
-                </article>
-                <article className="pillar-card" onMouseMove={onSpotlightMove}>
-                  <Icon name="cpu" size={20} />
-                  <h3>AI-Assisted SOC</h3>
-                  <p>Local LLMs (Ollama), MCP tool workflows, and human-approved containment pipelines.</p>
-                </article>
-                <article className="pillar-card" onMouseMove={onSpotlightMove}>
-                  <Icon name="network" size={20} />
-                  <h3>Networks &amp; Support</h3>
-                  <p>OSPF, BGP basics, VLANs, SNMP observability, PCAP analysis, and hardware diagnostics.</p>
-                </article>
+              <div className="row g-3 pillar-row">
+                <div className="col-12 col-md-4">
+                  <article className="pillar-card h-100" onMouseMove={onSpotlightMove}>
+                    <Icon name="shield" size={20} />
+                    <h3>Blue &amp; Red Team</h3>
+                    <p>SIEM detection, MITRE ATT&amp;CK labs, alert tuning, and authorized pentesting practice.</p>
+                  </article>
+                </div>
+                <div className="col-12 col-md-4">
+                  <article className="pillar-card h-100" onMouseMove={onSpotlightMove}>
+                    <Icon name="cpu" size={20} />
+                    <h3>AI-Assisted SOC</h3>
+                    <p>Local LLMs (Ollama), MCP tool workflows, and human-approved containment pipelines.</p>
+                  </article>
+                </div>
+                <div className="col-12 col-md-4">
+                  <article className="pillar-card h-100" onMouseMove={onSpotlightMove}>
+                    <Icon name="network" size={20} />
+                    <h3>Networks &amp; Support</h3>
+                    <p>OSPF, BGP basics, VLANs, SNMP observability, PCAP analysis, and hardware diagnostics.</p>
+                  </article>
+                </div>
               </div>
 
-              <div className="learning-bar">
+              <div className="learning-bar d-flex flex-wrap align-items-center gap-3">
                 <span className="mono-tag">CURRENTLY LEARNING</span>
                 <div className="chip-row">
                   {profile.currentlyLearning.map((item) => (
@@ -587,7 +593,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="about-terminal">
+            <div className="col-12 col-xl-5 about-terminal">
               <TerminalConsole
                 onCopyEmail={copyEmail}
                 onToggleTheme={toggleTheme}

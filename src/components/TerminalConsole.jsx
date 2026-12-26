@@ -186,7 +186,7 @@ export default function TerminalConsole({ onCopyEmail, onToggleTheme, onJump }) 
 
   return (
     <div className="term-shell" onClick={() => inputRef.current?.focus()}>
-      <div className="term-chrome">
+      <div className="term-chrome d-flex flex-wrap align-items-center">
         <div className="term-dots" aria-hidden="true">
           <span />
           <span />
@@ -246,7 +246,7 @@ export default function TerminalConsole({ onCopyEmail, onToggleTheme, onJump }) 
         </button>
       </form>
 
-      <div className="term-quick" role="group" aria-label="Quick terminal commands">
+      <div className="term-quick d-flex flex-wrap" role="group" aria-label="Quick terminal commands">
         <span>TRY:</span>
         {quickCommands.map((cmd) => (
           <button

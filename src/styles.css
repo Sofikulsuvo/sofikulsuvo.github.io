@@ -971,9 +971,6 @@ main {
    ABOUT + TERMINAL
    ========================================================= */
 .about-grid {
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 28px;
   align-items: start;
 }
 
@@ -990,9 +987,6 @@ main {
 }
 
 .pillar-row {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
   margin-bottom: 18px;
 }
 
@@ -2392,7 +2386,6 @@ main {
   .hero-inner {
     text-align: left;
   }
-  .about-grid,
   .background-grid,
   .soc-detail {
     grid-template-columns: 1fr;
@@ -2426,7 +2419,6 @@ main {
   .float-chip {
     display: none;
   }
-  .pillar-row,
   .projects-grid,
   .skills-grid,
   .social-grid,
@@ -2548,7 +2540,6 @@ main {
   }
   .term-chrome {
     gap: 8px;
-    flex-wrap: wrap;
   }
   .term-title {
     min-width: 0;
@@ -2564,7 +2555,6 @@ main {
   }
   .term-quick {
     overflow: visible;
-    flex-wrap: wrap;
   }
   .term-quick button {
     min-height: 40px;
