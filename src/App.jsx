@@ -316,7 +316,7 @@ export default function App() {
             </span>
           </a>
 
-          <div className="navlinks">
+          <div className="navlinks d-none d-lg-flex">
             {navItems.map(([id, label]) => (
               <a
                 key={id}
@@ -329,6 +329,18 @@ export default function App() {
           </div>
 
           <div className="nav-actions">
+            <button
+              type="button"
+              className="mobile-nav-toggle d-inline-flex d-lg-none"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#mobileNavigation"
+              aria-controls="mobileNavigation"
+              aria-label="Open navigation menu"
+            >
+              <span />
+              <span />
+              <span />
+            </button>
             <button
               type="button"
               className="cmd-trigger"
@@ -355,13 +367,50 @@ export default function App() {
         </div>
       </header>
 
+      <div
+        className="offcanvas offcanvas-end mobile-nav-panel"
+        tabIndex="-1"
+        id="mobileNavigation"
+        aria-labelledby="mobileNavigationTitle"
+      >
+        <div className="offcanvas-header">
+          <div>
+            <span className="mono-tag">SITE NAVIGATION</span>
+            <h2 className="offcanvas-title" id="mobileNavigationTitle">Explore sections</h2>
+          </div>
+          <button
+            type="button"
+            className="mobile-nav-close"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close navigation menu"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div className="offcanvas-body">
+          <nav className="mobile-nav-links" aria-label="Mobile navigation">
+            {navItems.map(([id, label]) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                className={activeNav === id ? 'active' : ''}
+                data-bs-dismiss="offcanvas"
+              >
+                <span>{label}</span>
+                <Icon name="arrowUpRight" size={14} />
+              </a>
+            ))}
+          </nav>
+        </div>
+      </div>
+
       <main id="main">
         {/* HERO */}
         <section className="hero" id="top">
           <NetworkCanvas light={light} />
 
-          <div className="hero-inner">
-            <div className="hero-copy">
+          <div className="hero-inner row g-4">
+            <div className="hero-copy col-12 col-lg-7">
               <div className="eyebrow">
                 <span className="pulse-dot" aria-hidden="true" />
                 <span>DHAKA, BANGLADESH</span>
@@ -426,7 +475,7 @@ export default function App() {
               </div>
             </div>
 
-            <div className="hero-visual">
+            <div className="hero-visual col-12 col-lg-5">
               <div className="dossier-card">
                 <span className="corner tl" aria-hidden="true" />
                 <span className="corner tr" aria-hidden="true" />
