@@ -78,6 +78,16 @@ export default function ProjectModal({ project, onClose }) {
         </div>
 
         <div className="modal-foot">
+          {project.demoUrl && (
+            <a className="btn secondary" href={project.demoUrl} target="_blank" rel="noreferrer">
+              View Live Demo
+            </a>
+          )}
+          {project.repoUrl && (
+            <a className="btn secondary" href={project.repoUrl} target="_blank" rel="noreferrer">
+              View Source
+            </a>
+          )}
           <button type="button" className="btn primary" onClick={onClose}>
             Done Reading
           </button>

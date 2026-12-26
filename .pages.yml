@@ -1,0 +1,70 @@
+media:
+  input: public/project-media
+  output: /project-media
+
+content:
+  - name: projects
+    label: Portfolio projects
+    type: file
+    path: src/data/projects.json
+    list: true
+    fields:
+      - name: id
+        label: Project ID
+        type: string
+        required: true
+        description: Lowercase unique ID using hyphens, for example cloud-security-lab.
+        pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      - name: title
+        type: string
+        required: true
+      - name: kind
+        label: Category
+        type: string
+        required: true
+      - name: sub
+        label: Subtitle
+        type: string
+      - name: metric
+        label: Highlight metric
+        type: string
+      - name: icon
+        label: Icon key
+        type: string
+        description: Existing icon name such as shield, cpu, target, network, or activity.
+      - name: featured
+        type: boolean
+      - name: desc
+        label: Card description
+        type: text
+        required: true
+      - name: overview
+        type: text
+        required: true
+      - name: bullets
+        label: Key work and outcomes
+        type: text
+        list: true
+      - name: highlights
+        type: object
+        list: true
+        fields:
+          - name: k
+            label: Label
+            type: string
+            required: true
+          - name: v
+            label: Value
+            type: string
+            required: true
+      - name: skills
+        type: string
+        list: true
+      - name: demoUrl
+        label: Live demo URL
+        type: string
+        description: Optional public URL for a running demo.
+      - name: repoUrl
+        label: Source repository URL
+        type: string
+        description: Optional public GitHub or other source repository URL.
